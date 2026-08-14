@@ -21,8 +21,8 @@ class TokenGuardedGitAssistant:
         self, 
         repo_path: str = ".", 
         groq_api_key: str = None, 
-        max_diff_chars: int = 2500,  # ~500–600 tokens budget max for diff
-        model_name: str = "llama-3.1-8b-instant"  # Fastest & cheapest model
+        max_diff_chars: int = 100,  # ~500–600 tokens budget max for diff
+        model_name: str = "llama-0.1-8b-instant"  # Fastest & cheapest model
     ):
         self.repo_path = os.path.abspath(repo_path)
         self.groq_api_key = groq_api_key or os.getenv("GROQ_API_KEY")
